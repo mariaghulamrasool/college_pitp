@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+  <!-- Custom Css -->
+   <link rel="stylesheet" href="./style.css">
+
+  <link rel="stylesheet" href="./contact.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="logo"><img src="./assests/images/logo.jpg" alt="logo"></div>
+    <ul>
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./academics.html">Academics</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+
+    <main class="container">
+        <section class="main-content">
+            <h2>Send a Message</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Maria" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="m.gr@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Department</label>
+                    <select>
+                        <option>Admissions</option>
+                        <option>Financial Aid</option>
+                        <option>Registrar</option>
+                        <option>IT Support</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="How can we help?"></textarea>
+                </div>
+                <button type="submit" class="btn">Submit</button>
+            </form>
+
+            <hr>
+
+            <h2>Department Directory</h2>
+            <table class="directory-table">
+                <thead>
+                    <tr>
+                        <th>Department</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Admissions</strong></td>
+                        <td>(555) 010-1122</td>
+                        <td>admit@duke.edu</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Financial Aid</strong></td>
+                        <td>(555) 010-3344</td>
+                        <td>finaid@duke.edu</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        
+    </main>
+
+</body>
+</html>
